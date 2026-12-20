@@ -1,0 +1,5 @@
+# irenemgit5/docker-compose
+*.log
+.DS_Store
+coverage/
+*.bak
